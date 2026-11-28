@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark"><meta name="description" content="$description">
+<title>$title</title><link rel="icon" href="${root}assets/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="${root}assets/styles/site.css">
+<script src="${root}assets/scripts/theme.js"></script><script defer src="${root}assets/scripts/site.js"></script>
+$extra_head
+</head>
+<body data-page="$page" data-root="$root" data-article="$article_id">
+<a href="#main" class="skip">Skip to content</a>
+<header class="mast"><div class="shell mast-inner">
+<a class="wordmark" href="${root}index.html" aria-label="Study Engine home"><img src="${root}assets/mark.svg" width="37" height="37" alt="">Study Engine</a>
+<nav aria-label="Main navigation">$nav</nav>
+<button class="theme icon-button" aria-label="Change color theme" title="Change color theme" hidden>$theme_icon</button>
+</div></header>
+<main class="shell" id="main">$body</main>
+<footer class="shell footer"><a href="${root}index.html" class="footer-brand">Study Engine</a><a href="${root}archive/">Browse the archive <span aria-hidden="true">↗</span></a></footer>
+</body></html>

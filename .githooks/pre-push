@@ -1,0 +1,18 @@
+#!/bin/sh
+set -eu
+expected='git@github.com-personal:TyagiDemon/study-engine.git'
+if [ "$1" != origin ] || [ "$2" != "$expected" ]; then
+    echo 'Refusing an unauthorized publishing destination.' >&2
+    exit 1
+fi
+python3 scripts/edition.py guard
+while read -r local_ref local_oid remote_ref remote_oid; do
+    if [ "$local_ref" != refs/heads/main ] || [ "$remote_ref" != refs/heads/main ]; then
+        echo 'Only main may be published.' >&2
+        exit 1
+    fi
+    case "$remote_oid" in
+        0000000000000000000000000000000000000000) ;;
+        *) scripts/project-git merge-base --is-ancestor "$remote_oid" "$local_oid" || exit 1 ;;
+    esac
+done

@@ -1,0 +1,9 @@
+{
+  "feedback": ["Use explanatory diagrams, GIFs or animations to make mechanisms easier to understand."],
+  "underrepresented": ["Physical computing", "Operating systems", "Scientific instruments", "Programming languages", "Distributed systems"],
+  "editions": {
+    "2026-11-28-flipped-bit": {
+      "future_explorations": ["What changes when scratches destroy whole runs of bits?", "How erasure codes exploit a known missing position"]
+    }
+  }
+}
