@@ -3,10 +3,11 @@ import tempfile
 import unittest
 from datetime import date
 from pathlib import Path
+from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 from build import ARTICLE_DIR, load_articles
-from edition import check_date
+from edition import check_date, tracked_edition
 
 
 class Editions(unittest.TestCase):
@@ -28,11 +29,21 @@ class Editions(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, "Duplicate"):
                 load_articles(folder)
 
+    def test_publish_status_uses_the_fetched_commit_only(self):
+        day = date(2026, 11, 28)
+        folder = "content/articles/2026/11/"
+        with patch("edition.git", return_value=f"{folder}2026-11-28-flipped-bit.md\0") as git:
+            self.assertEqual(tracked_edition("remote-sha", day), "2026-11-28-flipped-bit")
+            git.assert_called_once_with(
+                "ls-tree", "-z", "--full-tree", "--name-only", "remote-sha", "--", folder
+            )
+        with patch("edition.git", return_value=""):
+            self.assertIsNone(tracked_edition("remote-sha", day))
+
 
 class GeneratedPages(unittest.TestCase):
     def test_second_issue_connects_archive_navigation_related_and_contents(self):
         from dataclasses import replace
-        from unittest.mock import patch
         import build
 
         original = next(a for a in load_articles() if a.id == "2026-11-28-flipped-bit")

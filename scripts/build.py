@@ -211,13 +211,31 @@ def library(section):
     page(section, f"{title} — Study Engine", intro, section, body)
 
 
+def load_history(articles):
+    history = json.loads((ROOT / "editorial/history.json").read_text())
+    if set(history["editions"]) != {article.id for article in articles}:
+        raise ValueError("Add editorial history for each article ID")
+    for key in ("underrepresented", "feedback"):
+        if not isinstance(history[key], list) or not all(isinstance(item, str) and item.strip() for item in history[key]):
+            raise ValueError(f"Invalid editorial history field: {key}")
+    for article_id, notes in history["editions"].items():
+        for key in ("format", "style"):
+            if not isinstance(notes.get(key), str) or not notes[key].strip():
+                raise ValueError(f"Add editorial {key} for {article_id}")
+        for key in ("open_questions", "future_explorations"):
+            values = notes.get(key)
+            if (not isinstance(values, list) or not all(isinstance(item, str) and item.strip() for item in values)):
+                raise ValueError(f"Invalid editorial {key} for {article_id}")
+        if not notes["open_questions"] and not notes["future_explorations"]:
+            raise ValueError(f"Add an editorial follow-up for {article_id}")
+    return history
+
+
 def build():
     articles = load_articles()
     if not articles:
         raise ValueError("Add at least one edition")
-    notes = json.loads((ROOT / "editorial/history.json").read_text())
-    if set(notes["editions"]) != {a.id for a in articles}:
-        raise ValueError("Add editorial history for each article ID")
+    load_history(articles)
     if OUT.exists():
         if OUT.is_symlink():
             raise ValueError("Refusing symlink output directory")

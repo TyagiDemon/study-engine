@@ -29,7 +29,7 @@ Open http://127.0.0.1:8000/ . Rebuild after editing a source file. Generated out
 
 Each edition is a Markdown file at content/articles/YYYY/MM/YYYY-MM-DD-slug.md. The opening TOML block is delimited by three plus signs. Copy an existing edition's metadata and set its ID, title, date, category, difficulty, tags and summary. The ID matches the filename without the extension and becomes its permanent URL. Keep IDs stable when editing titles. Optional cover, cover_alt and cover_caption fields describe an illustration in assets/diagrams/. Reading time is estimated from the rendered article at 200 words per minute.
 
-Use standard Markdown headings, tables, fenced code with a language name, HTML details for spoilers and native MathML for equations. Article asset links are relative to the published article directory at articles/ID/. Put media in assets/ and runnable examples in experiments/YYYY/MM/. The build creates the home page, archive, searchable metadata index, article navigation and related links. EDITORIAL.md explains how to select and research a subject. Editorial notes live in editorial/history.json.
+Use standard Markdown headings, tables, fenced code with a language name, HTML details for spoilers and native MathML for equations. Article asset links are relative to the published article directory at articles/ID/. Put media in assets/ and runnable examples in experiments/YYYY/MM/. The build creates the home page, archive, searchable metadata index, article navigation and related links. EDITORIAL.md explains how to select and research a subject. Editorial notes live in editorial/history.json. After synchronizing with GitHub, run `.venv/bin/python scripts/editorial_report.py` for the coverage, difficulty, length, styles and formats of previous editions, with open questions and reader feedback.
 
 ## Publish and operate
 
@@ -38,3 +38,5 @@ The approved public repository is [TyagiDemon/study-engine](https://github.com/T
 After validation and diff review, commit to main and run `python3 scripts/edition.py push`. GitHub Pages must have **GitHub Actions** selected as its source. The workflow validates and builds the site, then deploys only _site/. All URLs work under /study-engine/. The deployment uses GitHub's scoped workflow permissions.
 
 The single Codex schedule is **Study Engine — Daily Edition**, daily at 07:00 Asia/Kolkata on the local Mac. Keep the Mac awake and Codex running. For a manual edition, open this project in Codex and say “Run today's Study Engine edition using AUTOMATION.md.” Pause or resume the schedule in Codex Automations. For duplicate prevention, deployment checks and recovery from a dirty checkout, interrupted push, failed build, or missed run, follow AUTOMATION.md.
+
+For a read-only publication check against the current GitHub main, run `python3 scripts/edition.py remote-check`. See AUTOMATION.md for cloud setup and reading reminders.
