@@ -5,7 +5,6 @@
   "underrepresented": [
     "Physical computing",
     "Operating systems",
-    "Scientific instruments",
     "Programming languages",
     "Distributed systems"
   ],
@@ -18,6 +17,16 @@
       ],
       "future_explorations": [
         "How erasure codes exploit a known missing position"
+      ]
+    },
+    "2026-11-29-lock-in-amplifier": {
+      "format": "Instrument walkthrough with a reproducible numerical experiment",
+      "style": "Optical measurement case built from timed subtraction to dual-phase detection",
+      "open_questions": [
+        "How should you choose a lock-in filter if the reflection changes on the same timescale as a nearby interferer?"
+      ],
+      "future_explorations": [
+        "Compare block averaging and cascaded low-pass filters on the same moving optical target"
       ]
     }
   }

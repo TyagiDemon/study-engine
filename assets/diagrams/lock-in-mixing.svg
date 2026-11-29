@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 376" role="img" aria-labelledby="title description">
+  <title id="title">Mixing with a 1,000 Hz reference</title>
+  <desc id="description">A steady background becomes 1,000 Hz. A 1,000 Hz reflection yields a steady term and a 2,000 Hz ripple. A 1,030 Hz stray tone yields a 30 Hz beat and a 2,030 Hz ripple.</desc>
+  <rect width="520" height="376" fill="#183330"/>
+  <g font-family="system-ui, sans-serif">
+    <text x="24" y="43" fill="#f2f5e7" font-size="24" font-weight="700">Mix with a 1,000 Hz reference</text>
+    <g fill="#c2d6cd" font-size="18" font-weight="600">
+      <text x="43" y="82">Detector signal</text>
+      <text x="311" y="82">After multiplication</text>
+    </g>
+    <g fill="#22443e">
+      <rect x="24" y="98" width="472" height="70" rx="6"/>
+      <rect x="24" y="177" width="472" height="70" rx="6"/>
+      <rect x="24" y="256" width="472" height="70" rx="6"/>
+    </g>
+    <g fill="#f2f5e7" font-size="19">
+      <text x="43" y="126">Steady background</text>
+      <text x="43" y="205">Reflection</text>
+      <text x="43" y="284">Stray tone</text>
+      <text x="43" y="150">0 Hz</text>
+      <text x="43" y="229">1,000 Hz</text>
+      <text x="43" y="308">1,030 Hz</text>
+      <text x="311" y="139">1,000 Hz</text>
+      <text x="311" y="229">2,000 Hz ripple</text>
+      <text x="311" y="308">2,030 Hz ripple</text>
+    </g>
+    <g fill="#ffda94" font-size="19" font-weight="700">
+      <text x="311" y="205">0 Hz steady term</text>
+      <text x="311" y="284">30 Hz beat</text>
+    </g>
+    <g fill="none" stroke="#b7d5c8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M242 133h44m-7-7 7 7-7 7"/>
+      <path d="M242 212h44m-7-7 7 7-7 7"/>
+      <path d="M242 291h44m-7-7 7 7-7 7"/>
+    </g>
+    <text x="24" y="353" fill="#c2d6cd" font-size="18">A short average can keep part of the 30 Hz beat.</text>
+  </g>
+</svg>
