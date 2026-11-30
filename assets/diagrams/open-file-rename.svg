@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 405" role="img" aria-labelledby="title description">
+  <title id="title">Two readers across a rename</title>
+  <desc id="description">Before rename, reader 1 and rules.txt point to file A, and rules.new points to file B. After rename, reader 1 still points to A. The name rules.new is gone. Both rules.txt and reader 2 point to B.</desc>
+  <rect width="400" height="405" fill="#183330"/>
+  <g fill="#22443e">
+    <rect x="14" y="12" width="372" height="181" rx="8"/>
+    <rect x="14" y="211" width="372" height="182" rx="8"/>
+  </g>
+  <g font-family="system-ui, sans-serif" fill="#f2f5e7">
+    <g font-size="23" font-weight="700">
+      <text x="29" y="45">Before rename</text>
+      <text x="29" y="245">After rename</text>
+    </g>
+    <g fill="#2d514a" stroke="#93b7a8">
+      <rect x="247" y="66" width="121" height="50" rx="6"/>
+      <rect x="247" y="132" width="121" height="50" rx="6"/>
+      <rect x="247" y="266" width="121" height="50" rx="6"/>
+      <rect x="247" y="332" width="121" height="50" rx="6"/>
+    </g>
+    <g font-size="18">
+      <text x="29" y="82">Reader 1</text>
+      <text x="29" y="110">rules.txt</text>
+      <text x="29" y="162">rules.new</text>
+      <text x="29" y="297">Reader 1</text>
+      <text x="29" y="348">rules.txt</text>
+      <text x="29" y="377">Reader 2</text>
+    </g>
+    <g font-size="17" text-anchor="middle">
+      <text x="307" y="87">File A</text>
+      <text x="307" y="106" fill="#ffda94">Version 1</text>
+      <text x="307" y="153">File B</text>
+      <text x="307" y="172" fill="#ffda94">Version 2</text>
+      <text x="307" y="287">File A</text>
+      <text x="307" y="306" fill="#ffda94">Version 1</text>
+      <text x="307" y="353">File B</text>
+      <text x="307" y="372" fill="#ffda94">Version 2</text>
+    </g>
+    <g fill="none" stroke="#b7d5c8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M138 77h100m-7-6 7 6-7 6"/>
+      <path d="M138 105h100m-7-6 7 6-7 6"/>
+      <path d="M138 157h100m-7-6 7 6-7 6"/>
+      <path d="M138 291h100m-7-6 7 6-7 6"/>
+      <path d="M138 343h100m-7-6 7 6-7 6"/>
+      <path d="M138 372h100m-7-6 7 6-7 6"/>
+    </g>
+  </g>
+</svg>
