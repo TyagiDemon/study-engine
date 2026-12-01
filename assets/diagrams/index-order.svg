@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 324" role="img" aria-labelledby="title description">
+  <title id="title">Two adjacent index ranges and their three newest readings</title>
+  <desc id="description">The device-first index groups A's ticks 108, 104, 100, 98 before B's ticks 110, 104, 102, 99. The three newest readings across the groups are B at 110, A at 108, and B at 104. B wins the tie at tick 104 with sample ID 16 versus A's 15.</desc>
+  <rect width="420" height="324" rx="10" fill="#172e2a"/>
+  <g font-family="system-ui, sans-serif" fill="#f5f4e8">
+    <text x="20" y="33" font-size="23" font-weight="700">Device-first index</text>
+    <text x="20" y="57" font-size="16" fill="#cae1d6">Read down A, then down B</text>
+    <rect x="19" y="74" width="185" height="125" rx="8" fill="#24443c"/>
+    <rect x="216" y="74" width="185" height="125" rx="8" fill="#24443c"/>
+    <g font-size="18" font-weight="700">
+      <text x="32" y="99">Device A</text>
+      <text x="229" y="99">Device B</text>
+    </g>
+    <g font-family="ui-monospace, monospace" font-size="17">
+      <text x="32" y="123">108 / 18</text>
+      <text x="32" y="144" fill="#ffdc9a">104 / 15</text>
+      <text x="32" y="165">100 / 10</text>
+      <text x="32" y="186"> 98 / 8</text>
+      <text x="229" y="123">110 / 19</text>
+      <text x="229" y="144" fill="#ffdc9a">104 / 16</text>
+      <text x="229" y="165">102 / 12</text>
+      <text x="229" y="186"> 99 / 9</text>
+    </g>
+    <text x="20" y="224" font-size="16" fill="#cae1d6">Each pair shows tick / sample ID</text>
+    <text x="20" y="257" font-size="21" font-weight="700">Newest three across A and B</text>
+    <g fill="#2e5046">
+      <rect x="19" y="272" width="119" height="32" rx="5"/>
+      <rect x="150" y="272" width="119" height="32" rx="5"/>
+      <rect x="281" y="272" width="119" height="32" rx="5"/>
+    </g>
+    <g font-family="ui-monospace, monospace" font-size="16" text-anchor="middle">
+      <text x="79" y="294">B 110 / 19</text>
+      <text x="210" y="294">A 108 / 18</text>
+      <text x="341" y="294" fill="#ffdc9a">B 104 / 16</text>
+    </g>
+  </g>
+</svg>

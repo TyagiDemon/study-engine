@@ -5,8 +5,7 @@
   "underrepresented": [
     "Physical computing",
     "Programming languages",
-    "Distributed systems",
-    "Databases"
+    "Distributed systems"
   ],
   "editions": {
     "2026-11-28-flipped-bit": {
@@ -37,6 +36,16 @@
       ],
       "future_explorations": [
         "Compare reader-held references, grace periods and shared locks for reclaiming old published versions"
+      ]
+    },
+    "2026-12-01-index-order": {
+      "format": "Query-plan investigation with a four-case in-memory SQL experiment",
+      "style": "Work from a change in the query plan to index key order and a top-k proof",
+      "open_questions": [
+        "How can a dashboard page through recent readings when new samples may arrive between requests?"
+      ],
+      "future_explorations": [
+        "Compare offset and keyset pagination for tied timestamps, with and without a shared snapshot"
       ]
     }
   }
