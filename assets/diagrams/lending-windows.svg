@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 260" role="img" aria-labelledby="title description">
+  <title id="title">Two successive loans overlap at bin B</title>
+  <desc id="description">Starting stock in bins A, B and C is 8, 3 and 0. The first loan covers A and B and moves three units from A to B. Once that loan ends, the second loan covers B and C and moves one unit from B to C. The final stock is 5, 5 and 1.</desc>
+  <rect width="420" height="260" rx="12" fill="#172e2a"/>
+  <g font-family="system-ui, sans-serif">
+    <g fill="#cae1d6" font-size="18" font-weight="600" text-anchor="middle">
+      <text x="172" y="36">Bin A</text>
+      <text x="266" y="36">Bin B</text>
+      <text x="360" y="36">Bin C</text>
+    </g>
+    <g fill="#24443c">
+      <rect x="129" y="56" width="86" height="50" rx="5"/>
+      <rect x="223" y="56" width="86" height="50" rx="5"/>
+      <rect x="317" y="56" width="86" height="50" rx="5"/>
+      <rect x="129" y="123" width="86" height="50" rx="5"/>
+      <rect x="223" y="123" width="86" height="50" rx="5"/>
+      <rect x="317" y="123" width="86" height="50" rx="5"/>
+      <rect x="129" y="190" width="86" height="50" rx="5"/>
+      <rect x="223" y="190" width="86" height="50" rx="5"/>
+      <rect x="317" y="190" width="86" height="50" rx="5"/>
+    </g>
+    <g fill="none" stroke="#ffdc9a" stroke-width="3">
+      <rect x="126" y="53" width="186" height="56" rx="8"/>
+      <rect x="220" y="120" width="186" height="56" rx="8"/>
+    </g>
+    <g fill="#f5f4e8" font-size="19">
+      <text x="17" y="88">First loan</text>
+      <text x="17" y="155">Next loan</text>
+      <text x="17" y="222">Final stock</text>
+    </g>
+    <g fill="#f5f4e8" font-size="23" font-weight="700" text-anchor="middle">
+      <text x="172" y="89">8</text><text x="266" y="89">3</text><text x="360" y="89">0</text>
+      <text x="172" y="156">5</text><text x="266" y="156">6</text><text x="360" y="156">0</text>
+      <text x="172" y="223">5</text><text x="266" y="223">5</text><text x="360" y="223">1</text>
+    </g>
+  </g>
+</svg>

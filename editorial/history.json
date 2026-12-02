@@ -4,7 +4,6 @@
   ],
   "underrepresented": [
     "Physical computing",
-    "Programming languages",
     "Distributed systems"
   ],
   "editions": {
@@ -46,6 +45,16 @@
       ],
       "future_explorations": [
         "Compare offset and keyset pagination for tied timestamps, with and without a shared snapshot"
+      ]
+    },
+    "2026-12-02-lending-windows": {
+      "format": "API design essay with a successful and a rejected compiler experiment",
+      "style": "Trace one overlapping slot from an in-place update to a lifetime in a method signature",
+      "open_questions": [
+        "What state does a lending cursor need if a caller wants to peek at a window without consuming it?"
+      ],
+      "future_explorations": [
+        "Compare a lending peek method with a buffered cursor that returns owned snapshots"
       ]
     }
   }
